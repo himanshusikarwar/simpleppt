@@ -1,0 +1,8 @@
+python-pptx>=0.6.21
+pytesseract>=0.3.10
+opencv-python>=4.5.0
+Pillow>=9.0.0
+numpy>=1.20.0
+
+# Optional: better OCR accuracy (larger install, PyTorch)
+# easyocr>=1.6.0
